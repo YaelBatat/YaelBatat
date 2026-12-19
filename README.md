@@ -11,9 +11,6 @@ My research lies at the intersection of **machine learning, NLP and causal infer
 ### DARE: Devil's Advocate Robustness Evaluation via Multi-Turn Debate
 Evaluates how well an argument withstands critical challenge by debating it against a **Devil's Advocate** over multiple turns. Standard LLM judges score each argument alone against a rubric, so they can favor a polished argument built on false premises. DARE puts each argument under pressure instead: an LLM judge scores every debate turn, and **minimax** over the debate tree yields a robustness score.
 
-### [DEFV – Debate-Enhanced Fact Verification](https://github.com/gilas19/DEFV.git)
-Explores how multi-agent debate improves fact verification, using fine-tuned T5 models on FEVER and CMV conversation data. Two agents argue opposing stances to improve claim verification accuracy. *(The groundwork that led to DARE.)*
-
 ---
 
 ## 🛠️ Tech Stack
